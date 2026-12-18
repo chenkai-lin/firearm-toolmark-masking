@@ -1,0 +1,104 @@
+{
+  "name": "nist-fadul_ruger-p95_fadul-4-2_photo",
+  "source": "nist_nrbtd",
+  "firearm": "Ruger P95",
+  "specimen": "Fadul-4-2",
+  "modality": "photo",
+  "caliber": "9mm",
+  "estimated_pixel_um": 5.54,
+  "primer_radius_px": 400,
+  "layers": {
+    "breech_face_impression": {
+      "name": "Breech-face impression",
+      "region": "breech_face",
+      "area_px": 319877,
+      "area_to_primer_area": 0.6364
+    },
+    "aperture_shear": {
+      "name": "Aperture shear",
+      "region": "aperture_shear",
+      "area_px": 0,
+      "area_to_primer_area": 0.0
+    },
+    "firing_pin_shear": {
+      "name": "Firing-pin shear",
+      "region": "firing_pin_shear",
+      "area_px": 65995,
+      "area_to_primer_area": 0.1313
+    },
+    "firing_pin_impression": {
+      "name": "Firing-pin impression",
+      "region": "firing_pin_impression",
+      "area_px": 552,
+      "area_to_primer_area": 0.0011
+    }
+  },
+  "firing_pin_impression": {
+    "crater_centre": [
+      656.0,
+      704.0
+    ],
+    "crater_radius_px": 135.41,
+    "fp_area_to_primer_area": 0.1324,
+    "fp_crater_radius_um": 750.2,
+    "fp_crater_radius_rel": 0.3385,
+    "fp_crater_offset_um": 368.8,
+    "fp_elongation": 1.186,
+    "fp_extension_fraction": 0.0439,
+    "rim_contrast": 0.2121,
+    "rim_fraction": 0.946,
+    "basin_solidity": 0.742,
+    "basin_threshold": 0.4851,
+    "n_candidates": 40
+  },
+  "drag": {
+    "detected": true,
+    "angle_deg": 10.5,
+    "angle_image_deg": 349.5,
+    "start": [
+      656.0,
+      704.0
+    ],
+    "tip": [
+      770.9518663773713,
+      682.7397467614985
+    ],
+    "prominence": 0.581,
+    "width_deg": 45.0,
+    "confidence": 0.581,
+    "reasons": []
+  },
+  "aperture_shear": {
+    "detected": false,
+    "axis_deg": 10.5,
+    "axis_source": "drag",
+    "side_deg": 190.5,
+    "evidence_ratio": 2.5,
+    "confidence": 0.005,
+    "shear_arc_extent_deg": 0.0,
+    "shear_area_to_primer_area": 0.0
+  },
+  "aperture_region": {
+    "aperture_method": "aperture ring",
+    "aperture_ring_fraction": 0.994,
+    "aperture_rays_found": 1.0,
+    "aperture_equiv_radius_rel": 0.5342,
+    "aperture_equiv_radius_um": 1183.7,
+    "aperture_area_to_primer_area": 0.2853
+  },
+  "round_crater": {
+    "round_used": false,
+    "round_radius_rel": 0.342,
+    "round_ratio": 1.01,
+    "round_contrast": 0.325,
+    "round_inside": 0.9
+  },
+  "drag_source": "black notch + orientation prior",
+  "needs_review": true,
+  "review_reasons": [
+    "drag from a weak cue (black notch + orientation prior): check",
+    "weak striation evidence (ratio 2.5 < 2.7): aperture shear not drawn"
+  ],
+  "angle_convention": "degrees counter-clockwise from +x as displayed (y up)",
+  "scale_note": "micrometre values are estimates: primer radius assumed to be the SAAMI value"
+}

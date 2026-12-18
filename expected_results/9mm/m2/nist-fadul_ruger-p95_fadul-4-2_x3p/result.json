@@ -1,0 +1,109 @@
+{
+  "name": "nist-fadul_ruger-p95_fadul-4-2_x3p",
+  "specimen": "Fadul-4-2",
+  "modality": "x3p",
+  "caliber": "9mm",
+  "canonical_pixel_um": 5.54,
+  "primer_radius_px": 400,
+  "layers": {
+    "breech_face_impression": {
+      "name": "Breech-face impression",
+      "colour_bgr": [
+        25,
+        31,
+        216
+      ],
+      "region": "breech_face",
+      "area_px": 172952,
+      "area_to_primer_area": 0.3441
+    },
+    "aperture_shear": {
+      "name": "Aperture shear",
+      "colour_bgr": [
+        86,
+        216,
+        86
+      ],
+      "region": "aperture_shear",
+      "area_px": 11592,
+      "area_to_primer_area": 0.0231
+    },
+    "firing_pin_shear": {
+      "name": "Firing-pin shear",
+      "colour_bgr": [
+        216,
+        86,
+        186
+      ],
+      "region": "firing_pin_shear",
+      "area_px": 51872,
+      "area_to_primer_area": 0.1032
+    },
+    "firing_pin_impression": {
+      "name": "Firing-pin impression",
+      "colour_bgr": [
+        216,
+        216,
+        86
+      ],
+      "region": "firing_pin_impression",
+      "area_px": 1108,
+      "area_to_primer_area": 0.0022
+    }
+  },
+  "firing_pin_impression": {
+    "crater_centre": [
+      681.0,
+      682.0
+    ],
+    "crater_radius_px": 120.14,
+    "fp_area_to_primer_area": 0.1054,
+    "fp_crater_radius_um": 665.6,
+    "fp_crater_offset_um": 329.1,
+    "fp_elongation": 1.226,
+    "fp_extension_fraction": 0.048,
+    "fp_nodata_fraction": 0.9772
+  },
+  "drag": {
+    "detected": true,
+    "angle_deg": 0.0,
+    "angle_image_deg": 360.0,
+    "start": [
+      681.0,
+      682.0
+    ],
+    "tip": [
+      828.0,
+      673.0
+    ],
+    "prominence": 0.156,
+    "width_deg": 24.0,
+    "confidence": 0.65,
+    "reasons": []
+  },
+  "aperture_shear": {
+    "detected": true,
+    "axis_deg": 0.0,
+    "axis_source": "drag",
+    "side_deg": 180.0,
+    "evidence_ratio": 7.43,
+    "confidence": 1.0,
+    "outer_zone_evidence_ratio": 4.78,
+    "shear_arc_extent_deg": 88.0,
+    "shear_area_to_primer_area": 0.0231
+  },
+  "aperture_region": {
+    "aperture_rays_found": 0.997,
+    "breech_face_level_um": -1.05,
+    "breech_face_roughness_um": 3.28,
+    "plateau_threshold_um": 13.54,
+    "plateau_height_um": 45.0,
+    "aperture_equiv_radius_um": 1231.4,
+    "aperture_circle_radius_um": 1253.9,
+    "aperture_area_to_primer_area": 0.3088
+  },
+  "needs_review": false,
+  "review_reasons": [],
+  "notes": [],
+  "angle_convention": "degrees counter-clockwise from +x as displayed (y up)"
+}

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cartridge-mask"
+version = "0.1.0"
+description = "Automatic masking of primer regions and firing-pin marks on cartridge-case head scans"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "opencv-python-headless>=4.9",
+    "scikit-image>=0.22",
+    "matplotlib>=3.8",
+    "pandas>=2.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+annotate = ["napari>=0.5", "PyQt6>=6.5"]   # M4 hand annotation only (scripts/annotate.py)
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["dataset: needs the cartridge-9mm-baseline dataset next to the project (deselect with -m 'not dataset')"]

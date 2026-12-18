@@ -1,0 +1,111 @@
+{
+  "name": "nist-lightstone_smith-wesson-40ve-sigma_lightstone-sw-4-1_x3p",
+  "specimen": "Lightstone SW 4-1",
+  "modality": "x3p",
+  "caliber": "40sw",
+  "canonical_pixel_um": 5.54,
+  "primer_radius_px": 400,
+  "layers": {
+    "breech_face_impression": {
+      "name": "Breech-face impression",
+      "colour_bgr": [
+        25,
+        31,
+        216
+      ],
+      "region": "breech_face",
+      "area_px": 254062,
+      "area_to_primer_area": 0.5054
+    },
+    "aperture_shear": {
+      "name": "Aperture shear",
+      "colour_bgr": [
+        86,
+        216,
+        86
+      ],
+      "region": "aperture_shear",
+      "area_px": 31758,
+      "area_to_primer_area": 0.0632
+    },
+    "firing_pin_shear": {
+      "name": "Firing-pin shear",
+      "colour_bgr": [
+        216,
+        86,
+        186
+      ],
+      "region": "firing_pin_shear",
+      "area_px": 65924,
+      "area_to_primer_area": 0.1312
+    },
+    "firing_pin_impression": {
+      "name": "Firing-pin impression",
+      "colour_bgr": [
+        216,
+        216,
+        86
+      ],
+      "region": "firing_pin_impression",
+      "area_px": 11074,
+      "area_to_primer_area": 0.022
+    }
+  },
+  "firing_pin_impression": {
+    "crater_centre": [
+      648.0,
+      662.0
+    ],
+    "crater_radius_px": 136.21,
+    "fp_area_to_primer_area": 0.1532,
+    "fp_crater_radius_um": 754.6,
+    "fp_crater_offset_um": 133.2,
+    "fp_elongation": 1.622,
+    "fp_extension_fraction": 0.1494,
+    "fp_nodata_fraction": 0.9855
+  },
+  "drag": {
+    "detected": true,
+    "angle_deg": 353.8,
+    "angle_image_deg": 6.2,
+    "start": [
+      648.0,
+      662.0
+    ],
+    "tip": [
+      868.0,
+      682.0
+    ],
+    "prominence": 0.543,
+    "width_deg": 46.0,
+    "confidence": 1.0,
+    "reasons": []
+  },
+  "aperture_shear": {
+    "detected": true,
+    "axis_deg": 173.8,
+    "axis_source": "drag",
+    "side_deg": 173.8,
+    "evidence_ratio": 4.57,
+    "confidence": 0.522,
+    "outer_zone_evidence_ratio": 4.57,
+    "shear_arc_extent_deg": 50.0,
+    "shear_area_to_primer_area": 0.0236
+  },
+  "aperture_region": {
+    "aperture_rays_found": 1.0,
+    "breech_face_level_um": 0.36,
+    "breech_face_roughness_um": 2.24,
+    "plateau_threshold_um": 9.3,
+    "plateau_height_um": 16.0,
+    "aperture_equiv_radius_um": 998.6,
+    "aperture_circle_radius_um": 872.4,
+    "aperture_area_to_primer_area": 0.2031
+  },
+  "needs_review": false,
+  "review_reasons": [],
+  "notes": [
+    "band grown outside the aperture outline"
+  ],
+  "angle_convention": "degrees counter-clockwise from +x as displayed (y up)"
+}

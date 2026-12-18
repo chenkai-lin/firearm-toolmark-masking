@@ -1,0 +1,26 @@
+{
+  "sample": "nist-fadul_ruger-p95_fadul-6-1_x3p",
+  "number": 31,
+  "modality": "x3p",
+  "drag_line": [
+    [
+      641.0,
+      662.0
+    ],
+    [
+      800.0,
+      670.0
+    ]
+  ],
+  "annotator": "user",
+  "initialised_from": "algorithm",
+  "saved_at": "2026-11-20 22:18:48",
+  "label_counts": {
+    "0": 1394888,
+    "1": 184866,
+    "2": 6869,
+    "3": 48583,
+    "4": 3194
+  },
+  "drag_source": "verbal verdict: algorithm-correct"
+}

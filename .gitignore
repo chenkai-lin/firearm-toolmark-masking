@@ -1,0 +1,23 @@
+# Python environment and build artefacts
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Run outputs (regenerable)
+my_results/
+cartridge-masking/outputs/
+cartridge-9mm-normalized/
+cartridge-other-normalized/
+
+# Data not redistributed here, and the deep-learning data folder
+dl-data/
+wheels/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,95 @@
+{
+  "name": "nist-lightstone_smith-wesson-40ve-sigma_lightstone-sw-4-1_photo-bfr",
+  "source": "nist_nrbtd",
+  "firearm": "Smith & Wesson 40VE Sigma",
+  "specimen": "Lightstone SW 4-1",
+  "modality": "photo",
+  "caliber": "40sw",
+  "estimated_pixel_um": 5.54,
+  "primer_radius_px": 400,
+  "layers": {
+    "breech_face_impression": {
+      "name": "Breech-face impression",
+      "region": "breech_face",
+      "area_px": 337163,
+      "area_to_primer_area": 0.6708
+    },
+    "aperture_shear": {
+      "name": "Aperture shear",
+      "region": "aperture_shear",
+      "area_px": 13031,
+      "area_to_primer_area": 0.0259
+    },
+    "firing_pin_shear": {
+      "name": "Firing-pin shear",
+      "region": "firing_pin_shear",
+      "area_px": 65200,
+      "area_to_primer_area": 0.1297
+    },
+    "firing_pin_impression": {
+      "name": "Firing-pin impression",
+      "region": "firing_pin_impression",
+      "area_px": 9016,
+      "area_to_primer_area": 0.0179
+    }
+  },
+  "firing_pin_impression": {
+    "crater_centre": [
+      647.0,
+      665.0
+    ],
+    "crater_radius_px": 137.21,
+    "fp_area_to_primer_area": 0.1467,
+    "fp_crater_radius_um": 760.1,
+    "fp_crater_radius_rel": 0.343,
+    "fp_crater_offset_um": 147.3,
+    "fp_elongation": 1.485,
+    "fp_extension_fraction": 0.118,
+    "rim_contrast": 0.304,
+    "rim_fraction": 0.95,
+    "basin_solidity": 0.688,
+    "basin_threshold": 0.3514,
+    "n_candidates": 43
+  },
+  "drag": {
+    "detected": true,
+    "angle_deg": 355.2,
+    "angle_image_deg": 4.8,
+    "start": [
+      647.0,
+      665.0
+    ],
+    "tip": [
+      857.6930654947045,
+      682.6615651677795
+    ],
+    "prominence": 0.427,
+    "width_deg": 48.0,
+    "confidence": 0.711,
+    "reasons": []
+  },
+  "aperture_shear": {
+    "detected": true,
+    "axis_deg": 175.2,
+    "axis_source": "drag",
+    "side_deg": 175.2,
+    "evidence_ratio": 3.73,
+    "confidence": 1.0,
+    "shear_arc_extent_deg": 37.0,
+    "shear_area_to_primer_area": 0.0061
+  },
+  "aperture_region": {
+    "aperture_method": "aperture ring",
+    "aperture_ring_fraction": 0.789,
+    "aperture_rays_found": 1.0,
+    "aperture_equiv_radius_rel": 0.4963,
+    "aperture_equiv_radius_um": 1099.8,
+    "aperture_area_to_primer_area": 0.2463
+  },
+  "round_crater": {},
+  "drag_source": "outline",
+  "needs_review": false,
+  "review_reasons": [],
+  "angle_convention": "degrees counter-clockwise from +x as displayed (y up)",
+  "scale_note": "micrometre values are estimates: primer radius assumed to be the SAAMI value"
+}
