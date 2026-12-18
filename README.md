@@ -22,8 +22,8 @@ the arrow 5), and the edge of the firing-pin hole scrapes striations on the oppo
 - **Inputs:** 3D topography scans (`.x3p`, ISO 5436-2) and photos (side light, ring light,
   web photos).
 - **Classical computer vision only.** There is no trained model: about 2 s per sample on a
-  laptop, and every step can be inspected. A U-Net comparison is in
-  [`cartridge-masking/dl/`](cartridge-masking/dl/README.md).
+  laptop, and every step can be inspected. A U-Net trained for comparison is
+  [described below](#deep-learning-comparison).
 - **Calibers:** developed on 9mm Luger, then tested on .40 S&W, .45 ACP, .380 ACP and
   .38 Special (including a revolver). Every threshold is a fraction of the primer radius, and
   caliber dimensions live in one registry.
@@ -123,6 +123,38 @@ include known problems, which biases the photo scores downwards.
 | ![](docs/figures/nist-fadul_ruger-p95_fadul-4-2_x3p_side_by_side.png) | ![](docs/figures/nist-fadul_ruger-p95_fadul-4-2_photo_side_by_side.png) |
 | **Lightstone SW 4-1, side-light photo** | **Lightstone SW 4-1, ring-light photo** |
 | ![](docs/figures/nist-lightstone_smith-wesson-40ve-sigma_lightstone-sw-4-1_photo_side_by_side.png) | ![](docs/figures/nist-lightstone_smith-wesson-40ve-sigma_lightstone-sw-4-1_photo-bfr_side_by_side.png) |
+
+## Deep-learning comparison
+
+For comparison, a U-Net was also trained: a torchvision ResNet-34 encoder, cross-entropy plus
+Dice loss, trained on a Kaggle GPU. Its training labels were the 169 results above, reviewed by
+hand and corrected where wrong (66 corrected, 103 accepted). It predicts the same four layers
+plus the drag arrow. It was then tested on data it had never seen:
+
+| Test | U-Net | Classical | Note |
+|---|---|---|---|
+| **Unseen firearms:** 297 NIST photos from 10 other studies, crater IoU against independent hand masks (Dundee, CC BY 4.0) | **0.894** | 0.862 | difference +0.032 (95 % CI +0.017 to +0.047) |
+| same, side-light photos only (140) | **0.875** | 0.803 | the classical method is most affected by oblique light |
+| same, ring-light photos only (157) | 0.912 | 0.916 | no difference |
+| same, photos with crater IoU below 0.5 | **0** | 11 | U-Net minimum 0.63 |
+| **Held-out NIST cases:** 118 photos, every layer against the 3D scan of the same case (mean IoU) | 0.628 | 0.619 | not significant; U-Net better on crater (+0.048) and breech face (+0.035) |
+| same, drag arrow within 15° of the 3D scan's arrow | **86 %** | 78 % | |
+
+The published DeepLabv3+ of the Dundee study scores 0.940 on the same 297 photos. It was trained
+on other photos of the same firearms, so that comparison favours it. The training set is small and
+mixed (5 calibres, 86 firearm models, 79 of them with one sample), so the U-Net results carry
+the limits listed in [`cartridge-masking/dl/README.md`](cartridge-masking/dl/README.md).
+
+![Unseen NIST photos: photo | classical | U-Net | published DeepLabv3+; white circle = Dundee hand mask; number = crater IoU](docs/figures/dl_comparison_unseen.png)
+
+*Rows 1-3: the U-Net copes where the classical method fails: concentric rings, and a second
+dent. Row 4: the U-Net draws the crater too small. Dundee masks and DeepLabv3+ predictions:
+Mookiah et al. (2025), Forensic Science International 375, 112554; data DOI 10.15132/10000262
+(CC BY 4.0).*
+
+The code is in [`cartridge-masking/dl/`](cartridge-masking/dl/README.md). The trained weights,
+training set and labels are not included: most training images are AFTE photos, which are
+not redistributed.
 
 ## Repository layout
 
